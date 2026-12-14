@@ -95,6 +95,3 @@ The qualification logic treats a business as a strong prospect when it has **no 
 
 ---
 
-## 📬 Contact
-
-> Add your name, LinkedIn, and email here.
